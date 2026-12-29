@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Strategic consulting for ambitious businesses."><meta property="og:type" content="website"><meta property="og:title" content="NOVA ADVISORY — Strategy consulting"><meta property="og:description" content="Strategic consulting for ambitious businesses."><meta property="og:image" content="https://example.test/og-default.png">
+<meta name="description" content="Strategic consulting for ambitious businesses."><meta property="og:type" content="website"><meta property="og:title" content="NOVA ADVISORY — Strategy consulting"><meta property="og:description" content="Strategic consulting for ambitious businesses."><meta property="og:image" content="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/og-default.png">
 <meta name="theme-color" content="#11120f"><title>NOVA ADVISORY — Strategy consulting</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -854,7 +854,7 @@ select.lang-toggle {
   }
 }
 </style>
-<meta property="og:url" content="https://example.test/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"NOVA ADVISORY","url":"https://example.test/","description":"Strategic consulting for ambitious businesses.","email":"hello@example.com","image":"https://example.test/og-default.png","sameAs":[]}</script><link rel="canonical" href="https://example.test/"><link rel="alternate" hreflang="en" href="https://example.test/"><link rel="alternate" hreflang="fa" href="https://example.test/fa"><link rel="alternate" hreflang="ru" href="https://example.test/ru"><link rel="alternate" hreflang="zh" href="https://example.test/zh"><link rel="alternate" hreflang="es" href="https://example.test/es"><link rel="alternate" hreflang="ar" href="https://example.test/ar"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/en.html"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"NOVA ADVISORY","url":"https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/en.html","description":"Strategic consulting for ambitious businesses.","email":"hello@example.com","image":"https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/og-default.png","sameAs":[]}</script><link rel="canonical" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/en.html"><link rel="alternate" hreflang="en" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/en.html"><link rel="alternate" hreflang="fa" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/index.html"><link rel="alternate" hreflang="ru" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/ru.html"><link rel="alternate" hreflang="zh" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/zh.html"><link rel="alternate" hreflang="es" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/es.html"><link rel="alternate" hreflang="ar" href="https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/ar.html"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2311120f'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23c7a66a' font-family='Georgia'%3EN%3C/text%3E%3C/svg%3E" type="image/svg+xml">
 </head>
 <body><a class="skip" href="#content">Skip to content</a>
 <div class="topline"><span data-i18n="topline">INDEPENDENT STRATEGIC ADVISORY</span><span id="locationLine"></span></div>
@@ -1364,7 +1364,7 @@ async function load(){
     initVisualEditor()
   }catch(e){$("#formNote").textContent="Website data could not be loaded."}
 }
-$("#langToggle").addEventListener("change",e=>{location.assign((e.target.value==="en"?"/":`/${e.target.value}`)+location.hash)});
+$("#langToggle").addEventListener("change",e=>{location.assign(({en:"en.html",fa:"index.html",ru:"ru.html",zh:"zh.html",es:"es.html",ar:"ar.html"})[e.target.value]+location.hash)});
 $(".menu-toggle").addEventListener("click",e=>{
   const open=$(".nav").classList.toggle("open");
   e.currentTarget.setAttribute("aria-expanded",String(open))
@@ -1397,7 +1397,7 @@ async function initVisualEditor(){
   if(document.getElementById("novaEditorBar"))return;
   const bar=document.createElement("div");
   bar.id="novaEditorBar";
-  bar.innerHTML='<strong>NOVA EDIT MODE</strong><span>Click any highlighted text to edit it.</span><button id="novaEditToggle">Start editing</button><button id="novaEditSave" hidden>Save changes</button><button id="novaEditCancel" hidden>Cancel</button><a href="/admin">Admin panel</a>';
+  bar.innerHTML='<strong>NOVA EDIT MODE</strong><span>Click any highlighted text to edit it.</span><button id="novaEditToggle">Start editing</button><button id="novaEditSave" hidden>Save changes</button><button id="novaEditCancel" hidden>Cancel</button><a href="https://github.com/mohammadnikuyi1389-sudo/nova-advisory-demo">Admin panel</a>';
   document.body.append(bar);
   const style=document.createElement("style");
   style.textContent='#novaEditorBar{position:fixed;z-index:99999;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#171914;color:#f5f0e5;border:1px solid #c7a66a;border-radius:12px;padding:12px 16px;box-shadow:0 8px 35px #0009;font:13px Arial}#novaEditorBar button,#novaEditorBar a{background:#c7a66a;color:#171914;border:0;border-radius:6px;padding:9px 12px;text-decoration:none;cursor:pointer}#novaEditorBar span{color:#c9c4b8}[contenteditable=true]{outline:2px dashed #c7a66a;outline-offset:4px;cursor:text}';
