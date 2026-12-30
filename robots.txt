@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohammadnikuyi1389-sudo.github.io/nova-advisory-demo/sitemap.xml
